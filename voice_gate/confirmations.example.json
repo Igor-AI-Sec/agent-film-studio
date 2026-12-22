@@ -1,0 +1,19 @@
+{
+  "_about": "Template for the owner's account confirmations, copied from the provider's billing panel by the OWNER (never by an agent). As shipped, every flag is false, so a copy of this file fails closed until the owner checks each item and sets it to true. Dates are ISO 8601; valid_until may be at most 7 days after confirmed_at.",
+  "pay_as_you_go_disabled": false,
+  "auto_top_up_disabled": false,
+  "usage_based_billing_disabled": false,
+  "api_key_scoped": false,
+  "commercial_license_plan": false,
+  "commercial_license_voice": false,
+  "plan_tier": "unknown",
+  "available_credits": 0,
+  "api_key_credit_limit": 0,
+  "approved_models": [],
+  "approved_voice_refs": [],
+  "approved_settings": {},
+  "approved_script_sha256": [],
+  "confirmed_at": "2026-01-01T00:00:00Z",
+  "valid_until": "2026-01-01T00:00:00Z",
+  "confirmed_by": "owner"
+}

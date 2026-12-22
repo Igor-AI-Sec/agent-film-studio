@@ -1,0 +1,18 @@
+{
+  "_about": "Example configuration. No keys, no account data. Model, endpoint and voice names are placeholders: the owner fills them in from the provider's documentation and their own voice library.",
+  "model": "example-tts-model",
+  "endpoint": "tts_with_timestamps",
+  "voice_ref": "narrator-voice-A",
+  "settings": { "stability": 0.5, "similarity": 0.75 },
+  "credits_per_char": 1.0,
+  "limits": {
+    "max_chars_per_request": 2000,
+    "max_chars_per_sample": 1000,
+    "max_chars_per_run": 40000,
+    "max_chars_per_day": 60000
+  },
+  "confirmed_pairs": [
+    ["example-tts-model", "tts_with_timestamps"]
+  ],
+  "compat_overrides": []
+}

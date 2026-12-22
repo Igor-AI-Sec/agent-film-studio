@@ -1,0 +1,14 @@
+{
+  "_about": "Variety thresholds for the synthetic demo. Identical to gates/variety.config.json except R1 (real material share), which is informational here because a synthetic demo has, by definition, no real archive material.",
+  "timeline_tolerance_s": 0.05,
+  "real_min_share": 0.05,
+  "real_target": [0.10, 0.15],
+  "max_run_without_real_s": 180,
+  "min_kinds": 3,
+  "max_kind_share": 0.90,
+  "graphic_kinds": ["MAP", "ANIM", "SHADOW"],
+  "graphic_techniques": ["diagram", "split_screen", "ink", "slide", "silk_map", "timelapse_3d"],
+  "min_graphic": 3,
+  "hands_max_share": 0.20,
+  "info_only": ["R1"]
+}

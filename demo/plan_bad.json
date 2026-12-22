@@ -1,0 +1,12 @@
+{
+  "_about": "The same scene planned badly: one technique for the whole scene. The variety gate blocks it before anything is rendered.",
+  "title": "Demo: monotonous plan (blocked)",
+  "fps": 30,
+  "width": 480,
+  "height": 270,
+  "shots": [
+    { "id": "D1", "start": 0.0, "end": 7.5, "kind": "ANIM", "technique": "story_2d (the lamp is lit)", "hands": false, "look": "lamp" },
+    { "id": "D2", "start": 7.5, "end": 8.0, "kind": "ANIM", "technique": "story_2d (the lamp again)", "hands": false, "look": "lamp" }
+  ],
+  "sound": { "bed": [], "sfx": [] }
+}
