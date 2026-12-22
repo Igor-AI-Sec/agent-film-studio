@@ -1,0 +1,5 @@
+[
+  { "id": "B1", "start": 0, "end": 30, "kind": "VIDEO", "technique": "archive_footage", "hands": false, "file": "assets/clip.mp4" },
+  { "id": "B2", "start": 30, "end": 60, "kind": "ANIM", "technique": "diagram" },
+  { "id": "B3", "start": 60, "end": 90, "kind": "PAINTING", "technique": "slide", "hands": false }
+]

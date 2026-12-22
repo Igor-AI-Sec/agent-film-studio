@@ -1,0 +1,15 @@
+{
+  "_about": "Synthetic chapter plan (fictional): 300 s, 10 shots, varied techniques. Expected: code 0.",
+  "shots": [
+    { "id": "S1", "start": 0, "end": 20, "kind": "VIDEO", "technique": "archive_footage", "hands": false, "candidate": "https://example.org/clip-1 (author, licence to verify)" },
+    { "id": "S2", "start": 20, "end": 50, "kind": "ANIM", "technique": "story_2d (keeper lights the lamp)", "hands": false },
+    { "id": "S3", "start": 50, "end": 70, "kind": "MAP", "technique": "map_story", "hands": false },
+    { "id": "S4", "start": 70, "end": 90, "kind": "PHOTO", "technique": "parallax", "hands": false, "candidate": "https://example.org/photo-2 (author, licence to verify)" },
+    { "id": "S5", "start": 90, "end": 130, "kind": "3D", "technique": "harbour_3d", "hands": true },
+    { "id": "S6", "start": 130, "end": 160, "kind": "SHADOW", "technique": "shadow_reenact", "hands": false },
+    { "id": "S7", "start": 160, "end": 180, "kind": "DOC", "technique": "tactile_desk", "hands": false, "real": true, "file": "assets/doc-3.png" },
+    { "id": "S8", "start": 180, "end": 230, "kind": "ANIM", "technique": "diagram", "hands": false },
+    { "id": "S9", "start": 230, "end": 260, "kind": "3D", "technique": "storm_3d", "hands": false },
+    { "id": "S10", "start": 260, "end": 300, "kind": "MIX", "technique": "match_cut", "hands": false, "candidate": "https://example.org/clip-4 (author, licence to verify)" }
+  ]
+}

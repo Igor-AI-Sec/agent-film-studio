@@ -1,0 +1,27 @@
+{
+  "_about": "Exceptions to the gates. An entry is honoured only if it names the gate, the rule, what it applies to, a reason, and the number of the supervisor/owner entry that approved it ('approved_in'). Entries without an entry number or a reason, past 'expires', or with a date not written as YYYY-MM-DD, are printed as IGNORED and change nothing. 'measured' (the value measured when the exception was accepted) is recorded for the audit trail; the gates do not use it. Copy this file to exceptions.json and pass it with --exceptions.",
+  "exceptions": [
+    {
+      "gate": "fade",
+      "rule": "fade_out",
+      "item": "bed_harbour",
+      "measured": "fade-out 0.48 s (rule: 1.0 s)",
+      "reason": "Intentional hard stop on the word 'silence'; the owner listened to 40-44 s and wants the abrupt end.",
+      "approved_in": "ENTRY 3",
+      "expires": "2099-12-31"
+    },
+    {
+      "gate": "variety",
+      "rule": "R3",
+      "plan": "ch4_plan_v2.json",
+      "reason": "Chapter 4 is a night-time reconstruction with no surviving photographs; 3D and shadow scenes only, agreed with the owner.",
+      "approved_in": "ENTRY 9"
+    },
+    {
+      "gate": "fade",
+      "rule": "fade_in",
+      "item": "wind_open",
+      "reason": "Example of an entry WITHOUT approval: it is ignored by the gate."
+    }
+  ]
+}

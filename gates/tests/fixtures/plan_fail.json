@@ -1,0 +1,9 @@
+{
+  "_about": "Synthetic chapter plan (fictional) with the problems the gate was written for: almost all one kind, no real material for minutes, hand work back to back, a real shot without a source. Expected: code 1 (R1, R3, R4b, R6, R8a, R8b) and a warning for R5.",
+  "shots": [
+    { "id": "A1", "start": 0, "end": 10, "kind": "PHOTO", "technique": "still", "hands": false },
+    { "id": "A2", "start": 10, "end": 200, "kind": "ANIM", "technique": "story_2d (sailors haul the rope)", "hands": true },
+    { "id": "A3", "start": 200, "end": 290, "kind": "ANIM", "technique": "story_2d (sailors tie the boat)", "hands": true },
+    { "id": "A4", "start": 290, "end": 300, "kind": "MAP", "technique": "map_story", "hands": false }
+  ]
+}
